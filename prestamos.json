@@ -1,0 +1,38 @@
+[
+    {
+        "codigo": "234234",
+        "estudiante": "gonzalo",
+        "codigo_estudiante": "234234234",
+        "tipo_material": "Libro",
+        "codigo_material": "42342",
+        "titulo": "fisca 2",
+        "autor": "nose",
+        "fecha_prestamo": "9/10/2026",
+        "dias": 7,
+        "fecha_devolucion": "16/10/2026"
+    },
+    {
+        "codigo": "0123",
+        "estudiante": "chosec",
+        "codigo_estudiante": "838239",
+        "tipo_material": "Revista",
+        "codigo_material": "1234",
+        "titulo": "ciencia",
+        "autor": "raul",
+        "fecha_prestamo": "09/12/2026",
+        "dias": 3,
+        "fecha_devolucion": "12/12/2026"
+    },
+    {
+        "codigo": "23423466",
+        "estudiante": "gonza",
+        "codigo_estudiante": "234234667",
+        "tipo_material": "Libro",
+        "codigo_material": "234240",
+        "titulo": "nose",
+        "autor": "mante",
+        "fecha_prestamo": "02/12/2025",
+        "dias": 7,
+        "fecha_devolucion": "09/12/2025"
+    }
+]
