@@ -13,7 +13,7 @@ Prestamos de la biblioteca de un colegio.
 ## 3. Integrantes
 
 - Gonzalo Andre Cabrera Huaman
-- Chosek
+- Chosec Titto Randy Romario 
 
 ## 4. Tecnologias utilizadas
 
